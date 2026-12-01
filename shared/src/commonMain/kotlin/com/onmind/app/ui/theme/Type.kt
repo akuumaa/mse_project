@@ -1,3 +1,4 @@
+
 package com.onmind.app.ui.theme
 
 import androidx.compose.material3.Typography
@@ -7,7 +8,7 @@ import androidx.compose.ui.unit.sp
 
 internal val OnMindTypography = Typography(
     headlineLarge = TextStyle(
-        fontSize = 28.sp,
+        fontSize = 30.sp,
         fontWeight = FontWeight.Bold
     ),
     titleLarge = TextStyle(
@@ -24,9 +25,16 @@ internal val OnMindTypography = Typography(
     bodyMedium = TextStyle(
         fontSize = 14.sp
     ),
+    labelLarge = TextStyle(
+        fontSize = 13.sp,
+        fontWeight = FontWeight.SemiBold
+    ),
+    labelMedium = TextStyle(
+        fontSize = 12.sp,
+        fontWeight = FontWeight.Medium
+    ),
     labelSmall = TextStyle(
         fontSize = 11.sp,
         fontWeight = FontWeight.Medium
     )
 )
-

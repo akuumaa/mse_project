@@ -11,9 +11,9 @@ import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
-import com.onmind.app.ui.theme.OnMindTheme
+import com.onmind.app.ui.theme.OnMindSpacing
+
 
 @Composable
 fun ThemePreviewScreen(
@@ -25,9 +25,14 @@ fun ThemePreviewScreen(
         color = MaterialTheme.colorScheme.background
     ) {
         Column(
-            modifier = Modifier.padding(24.dp),
-            verticalArrangement = Arrangement.spacedBy(16.dp)
+            modifier = Modifier.padding(OnMindSpacing.large),
+            verticalArrangement = Arrangement.spacedBy(OnMindSpacing.medium)
         ) {
+            Text(
+                text = "Aufgaben",
+                style = MaterialTheme.typography.headlineLarge
+            )
+
             Text(
                 text = "On Mind",
                 style = MaterialTheme.typography.headlineLarge,

@@ -8,23 +8,51 @@ import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.runtime.Composable
 
+
 private val DarkColorScheme = darkColorScheme(
     primary = PurplePrimary,
     onPrimary = Color.White,
+
+    secondary = PurpleAccent,
+    onSecondary = Color.White,
+
     background = DarkBackground,
     onBackground = DarkTextPrimary,
+
     surface = DarkSurface,
-    onSurface = DarkTextPrimary
+    onSurface = DarkTextPrimary,
+
+    surfaceContainer = DarkSurfaceRaised,
+    surfaceContainerHigh = DarkSurfaceVariant,
+
+    onSurfaceVariant = DarkTextSecondary,
+    outline = DarkTextMuted,
+
+    error = ErrorRed
 )
 
 private val LightColorScheme = lightColorScheme(
     primary = PurplePrimary,
     onPrimary = Color.White,
+
+    secondary = PurpleAccent,
+    onSecondary = Color.White,
+
     background = LightBackground,
     onBackground = LightTextPrimary,
+
     surface = LightSurface,
-    onSurface = LightTextPrimary
+    onSurface = LightTextPrimary,
+
+    surfaceContainer = LightSurfaceVariant,
+    surfaceContainerHigh = LightSurface,
+
+    onSurfaceVariant = LightTextSecondary,
+    outline = LightTextSecondary,
+
+    error = ErrorRed
 )
+
 
 
 

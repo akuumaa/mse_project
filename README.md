@@ -41,16 +41,39 @@ On Windows, use .\gradlew.bat instead of ./gradlew.
 
 Use the run button in your IDE's editor gutter, or run tests using Gradle tasks:
 
-- Android tests: `./gradlew :shared:testAndroidHostTest`
-- Web tests:
-  - Wasm target: `./gradlew :shared:wasmJsTest`
-  - JS target: `./gradlew :shared:jsTest`
+### Android Host Tests
 
----
+Local JVM tests that do not require an Android device or emulator.
 
-Learn more about [Kotlin Multiplatform](https://www.jetbrains.com/help/kotlin-multiplatform-dev/get-started.html),
-[Compose Multiplatform](https://kotlinlang.org/compose-multiplatform/),
-[Kotlin/Wasm](https://kotl.in/wasm/)…
+```bash
+./gradlew :shared:testAndroidHostTest
+```
 
-We would appreciate your feedback on Compose/Web and Kotlin/Wasm in the public Slack channel [#compose-web](https://slack-chats.kotlinlang.org/c/compose-web).
-If you face any issues, please report them on [YouTrack](https://youtrack.jetbrains.com/newIssue?project=CMP).
+### Android Device Tests
+
+Instrumentation tests that require a running Android emulator or a connected Android device with USB debugging enabled.
+
+```bash
+./gradlew :shared:connectedAndroidDeviceTest
+```
+
+Test location: `shared/src/androidDeviceTest/`
+
+
+### Web Tests
+
+**Wasm target:**
+
+```bash
+./gradlew :shared:wasmJsTest
+```
+
+**JS target:**
+
+```bash
+./gradlew :shared:jsTest
+```
+
+## Documentation
+
+Further technical documentation and development guidelines are available in the [Project Wiki](https://github.com/akuumaa/mse_project/wiki).
